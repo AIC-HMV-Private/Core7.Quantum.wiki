@@ -22,7 +22,7 @@ This repo powers the automation of viral drops, song scheduling, and content pos
 Creator | Master Architect | AI Voice Lead
 
 ## 🧩 Links
-- [TikTok Main Account](https://www.tiktok.com/@aichmv)  
+- [TikTok Main Account](https://www.tiktok.com/@austinvo9999)  
 - [Song Drop Builder](coming soon)
 - [AIC-HMV GitHub](https://github.com/AIC-HMV)
 
