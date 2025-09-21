@@ -1,11 +1,10 @@
 
 ![IMG_7252](https://github.com/user-attachments/assets/24b6aee8-1887-45c8-9b42-683ca69ad92c)
-![IMG_8475](https://github.com/user-attachments/assets/e4b80f5e-b3f8-4ebd-954e-a1da53025419)
-![IMG_8476](https://github.com/user-attachments/assets/82e5ad7b-a7e3-4185-b903-0b142cfbff03)
+
 
 # 🧠 AIC-HMV TikTok Wiki
 
-Welcome to the official TikTok automation and intelligence system by **GreekRhyme (Hung Minh Vo)**.
+Welcome to the official TikTok automation and intelligence system by ** ([Hung Minh Vo](https://www.tiktok.com/@austinvo9999?_t=ZT-8zf0KPXRZE5&_r=1))**.
 
 ## 🎯 Purpose
 This repo powers the automation of viral drops, song scheduling, and content posting across TikTok using custom AI + music intelligence.
@@ -18,12 +17,12 @@ This repo powers the automation of viral drops, song scheduling, and content pos
 - TikTok metadata tagging
 
 ## 👤 Owner
-**Hung Minh Vo (GreekRhyme)**  
-Creator | Master Architect | AI Voice Lead
+**Hung Minh Vo (https://aichmv.com/)**  
+Creator | Master Architect | AI Voice Lead | Owner Create Tiv
 
 ## 🧩 Links
 - [TikTok Main Account](https://www.tiktok.com/@austinvo9999)  
-- [Song Drop Builder](coming soon)
+- [Truth in My Hands](https://www.tiktok.com/t/ZT6wtFYPF/)
 - [AIC-HMV GitHub](https://github.com/AIC-HMV)
 
 ## 📌 Notes
@@ -31,4 +30,5 @@ All content and code under sovereign control. Do not clone, replicate, or remix 
 
 > “No one deletes. No one sees. DingDing🎖️ approved.”
 
----
+
+![IMG_2108](https://github.com/user-attachments/assets/ff9c7607-fb80-4fd1-9fc2-8b0ad7786967)
